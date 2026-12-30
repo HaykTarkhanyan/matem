@@ -53,7 +53,7 @@
     "name": "util"
   },
   "app/(math)/boot.tsx": {
-    "file": "_next/static/chunks/boot-bsw86Lyl.js",
+    "file": "_next/static/chunks/boot--5DAdV4L.js",
     "name": "boot",
     "src": "app/(math)/boot.tsx",
     "isDynamicEntry": true,
@@ -67,7 +67,7 @@
     ]
   },
   "math/client.js": {
-    "file": "_next/static/chunks/client-D4ydLMTX.js",
+    "file": "_next/static/chunks/client-BCeFXuIj.js",
     "name": "client",
     "src": "math/client.js",
     "isDynamicEntry": true,
@@ -141,7 +141,7 @@
     ]
   },
   "math/labs/labs.js": {
-    "file": "_next/static/chunks/labs-B6vOK3w7.js",
+    "file": "_next/static/chunks/labs-r_hW8L3X.js",
     "name": "labs",
     "src": "math/labs/labs.js",
     "isDynamicEntry": true,
@@ -153,7 +153,7 @@
     ]
   },
   "math/pages.js": {
-    "file": "_next/static/chunks/pages-BAsQjWw5.js",
+    "file": "_next/static/chunks/pages-bNPWT_OR.js",
     "name": "pages",
     "src": "math/pages.js",
     "isDynamicEntry": true,
@@ -168,7 +168,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-CN-eGXs2.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-DT4ZonjN.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -177,7 +177,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-k6Vu5jXO.js",
+    "file": "_next/static/chunks/layout-segment-context-m1QhTe7u.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -198,7 +198,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-CCu4aD-l.js",
+    "file": "_next/static/chunks/index-DyrEsgFl.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
